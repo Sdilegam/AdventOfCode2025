@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdventOfCode", "AdventOfCode\AdventOfCode.csproj", "{D3B684AD-5E15-401D-8177-513469BC1DED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdventUtils", "..\AdventOfCodeUtils\AdventUtils\AdventUtils.csproj", "{51E0AD17-2E0E-4E65-9698-E66286CC4526}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D3B684AD-5E15-401D-8177-513469BC1DED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3B684AD-5E15-401D-8177-513469BC1DED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3B684AD-5E15-401D-8177-513469BC1DED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3B684AD-5E15-401D-8177-513469BC1DED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51E0AD17-2E0E-4E65-9698-E66286CC4526}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51E0AD17-2E0E-4E65-9698-E66286CC4526}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51E0AD17-2E0E-4E65-9698-E66286CC4526}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51E0AD17-2E0E-4E65-9698-E66286CC4526}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
